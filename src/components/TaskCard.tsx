@@ -114,7 +114,7 @@ export function TaskCard({ task, teamMembers, onClick, onEdit, onDelete, isDragg
                   display: 'flex', alignItems: 'center', justifyContent: 'center',
                   fontSize: '0.58rem', fontWeight: 600,
                   border: '1.5px solid var(--surface)',
-                  marginLeft: -4, firstChild: 0,
+                  marginLeft: -4, 
                   background: `rgba(124,106,247,0.2)`, color: '#a78bfa',
                 }}>
                   {initials(m.name)}
