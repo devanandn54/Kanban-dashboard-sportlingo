@@ -1,4 +1,4 @@
-# NexPlay Board
+# Next Play Board
 
 A polished Kanban task board built with React + TypeScript + Supabase.
 

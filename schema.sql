@@ -1,5 +1,5 @@
 -- ============================================================
--- NexPlay Board — Supabase SQL Schema
+-- Next Play Board — Supabase SQL Schema
 -- Run this in your Supabase project's SQL Editor
 -- ============================================================
 

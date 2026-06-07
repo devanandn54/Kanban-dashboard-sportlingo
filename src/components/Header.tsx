@@ -26,7 +26,7 @@ export function Header({ stats, search, onSearch, onNewTask, onTeam, userId }: P
       <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', fontWeight: 600, fontSize: '0.95rem' }}>
           <div style={{ width: 8, height: 8, background: 'var(--accent)', borderRadius: '50%' }} />
-          NexPlay
+          Next Play
         </div>
         <span style={{ color: 'var(--text2)', fontSize: '0.85rem', paddingLeft: '1rem', borderLeft: '1px solid var(--border2)' }}>
           Sprint Board

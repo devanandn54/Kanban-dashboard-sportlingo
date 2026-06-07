@@ -1,4 +1,4 @@
-# NexPlay Board — Claude Code Instructions
+# Next Play Board — Claude Code Instructions
 
 This is a full-stack Kanban task board built with React + TypeScript + Vite + Supabase.
 
